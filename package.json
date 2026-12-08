@@ -1,6 +1,6 @@
 {
   "name": "dualcue",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Learn languages from YouTube: dual subtitles, vocabulary for your level, hover dictionary, wordbook and flashcards. Browser extension + optional self-hosted sync server.",
   "license": "MIT",

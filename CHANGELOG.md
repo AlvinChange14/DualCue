@@ -2,6 +2,12 @@
 
 All notable changes are listed here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] – 2026-12-08
+
+- Fixed: subtitles could stay stuck loading in browsers whose built-in Translator API never answers; DualCue now falls back to Google Translate after 5 seconds.
+- Fixed: the "downloading offline model" message no longer appears when the model is already installed.
+- Docs: explain the "Manifest file is missing" error when the Source code zip is loaded by mistake.
+
 ## [1.0.0] – 2026-12-08
 
 First public release.

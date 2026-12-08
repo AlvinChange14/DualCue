@@ -4,7 +4,7 @@
 import { Hono } from 'hono';
 import { cors } from 'hono/cors';
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.0.1';
 const KINDS = new Set(['word', 'video']);
 const MAX_CHANGES = 5000;
 const MAX_ITEM_BYTES = 100_000;
