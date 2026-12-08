@@ -1,0 +1,16 @@
+# docker compose up -d   →   http://localhost:8787
+services:
+  dualcue:
+    build: .
+    container_name: dualcue
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    environment:
+      # Generate with: openssl rand -base64 32
+      ACCESS_TOKENS: ${ACCESS_TOKENS:?Set ACCESS_TOKENS in .env (see .env.example)}
+    volumes:
+      - dualcue-data:/data
+
+volumes:
+  dualcue-data:

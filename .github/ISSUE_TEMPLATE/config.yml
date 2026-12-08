@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & ideas
+    url: https://github.com/AlvinChange14/dualcue/discussions
+    about: Ask questions and share how you learn with DualCue
+  - name: 🔒 Security issue
+    url: https://github.com/AlvinChange14/dualcue/security/advisories/new
+    about: Please report vulnerabilities privately

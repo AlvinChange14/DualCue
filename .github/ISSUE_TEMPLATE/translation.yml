@@ -1,0 +1,16 @@
+name: 🌍 Translation
+description: Add or fix a UI language
+labels: [i18n]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language
+      placeholder: Français (fr)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What would you like to add or fix?
+      description: See "Translating the UI" in CONTRIBUTING.md. A pull request is even better!

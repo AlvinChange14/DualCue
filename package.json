@@ -1,0 +1,32 @@
+{
+  "name": "dualcue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Learn languages from YouTube: dual subtitles, vocabulary for your level, hover dictionary, wordbook and flashcards. Browser extension + optional self-hosted sync server.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning --env-file-if-exists=.env server/src/node.js",
+    "dev": "node --no-warnings=ExperimentalWarning --env-file-if-exists=.env --watch server/src/node.js",
+    "test": "node --no-warnings=ExperimentalWarning --test server/test/*.test.js",
+    "lint": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "deploy": "wrangler deploy",
+    "cf:dev": "wrangler dev"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "hono": "^4.13.24"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.1"
+  },
+  "cloudflare": {
+    "bindings": {
+      "ACCESS_TOKENS": {
+        "description": "Your secret access token(s). One long random string, or name:token pairs separated by commas (one per person). At least 16 characters each."
+      }
+    }
+  }
+}

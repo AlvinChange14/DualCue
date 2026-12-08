@@ -1,0 +1,46 @@
+name: 🐞 Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report this! Please check the [FAQ](https://github.com/AlvinChange14/dualcue#-faq) first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: video
+    attributes:
+      label: YouTube video link
+      placeholder: https://www.youtube.com/watch?v=...
+  - type: input
+    id: langs
+    attributes:
+      label: Languages
+      placeholder: Learning English, translating into Spanish
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Translation engine
+      options: [Automatic, Browser built-in AI, Google Translate, DeepL, OpenAI-compatible LLM]
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 142 on Windows 11
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DualCue version
+      placeholder: 1.0.0 (shown on chrome://extensions)
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console errors or screenshots
+      description: Press F12 on the YouTube page, open the Console tab, and paste any red errors mentioning DualCue.
