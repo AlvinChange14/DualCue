@@ -165,7 +165,8 @@
       if (av === 'unavailable') { if (engine === 'builtin') toast(t('builtinFallback'), 5000); return; }
       state.builtin = await withTimeout(T.create({
         ...opts,
-        monitor: (m) => m.addEventListener('downloadprogress', (e) => toast(t('builtinDownloading', Math.round(e.loaded * 100)), 3000)),
+        // Only a real first-time download shows progress; an installed model can still emit a 0→100% event.
+        monitor: (m) => m.addEventListener('downloadprogress', (e) => { if (av !== 'available' && e.loaded < 1) toast(t('builtinDownloading', Math.round(e.loaded * 100)), 3000); }),
       }), 120000);
       state.builtin.dcKey = `${opts.sourceLanguage}>${opts.targetLanguage}`;
     } catch { if (engine === 'builtin') toast(t('builtinFallback'), 5000); }
