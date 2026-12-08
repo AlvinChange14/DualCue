@@ -64,7 +64,8 @@ DualCue is not on the extension stores yet, so you install it in developer mode.
 
 1. Download `dualcue-chrome-x.y.z.zip` from the [latest release](https://github.com/AlvinChange14/dualcue/releases/latest) and unzip it.
 2. Open `chrome://extensions` (Edge: `edge://extensions`) and turn on **Developer mode**.
-3. Click **Load unpacked** and pick the unzipped folder.
+3. Click **Load unpacked** and pick the unzipped folder (the one that contains `manifest.json`).
+   > Seeing "Manifest file is missing or unreadable"? You picked the **Source code** zip. Either use `dualcue-chrome-x.y.z.zip` from **Assets**, or pick the `extension` folder inside the source code.
 4. A welcome page opens: choose the language you are learning and your own language.
 5. Open any YouTube video with captions and click the **DualCue button** <img src="extension/icons/16.png" width="14" alt=""> in the player bar. That's it.
 

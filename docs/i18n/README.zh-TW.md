@@ -36,7 +36,8 @@ DualCue 是免費、開源的瀏覽器擴充套件，把 YouTube 變成語言課
 
 1. 到 [最新版本](https://github.com/AlvinChange14/dualcue/releases/latest) 下載 `dualcue-chrome-x.y.z.zip` 並解壓縮。
 2. 打開 `chrome://extensions`（Edge 是 `edge://extensions`），開啟右上角的「**開發人員模式**」。
-3. 按「**載入未封裝項目**」，選剛剛解壓縮的資料夾。
+3. 按「**載入未封裝項目**」，選剛剛解壓縮的資料夾（裡面要有 `manifest.json`）。
+   > 出現「資訊清單檔案遺失或無法讀取」？代表你下載的是 **Source code** 壓縮檔。請改下載 **Assets** 裡的 `dualcue-chrome-x.y.z.zip`，或選原始碼裡面的 `extension` 資料夾。
 4. 會開啟歡迎頁：選你要學的語言和你的母語。
 5. 打開任何有字幕的 YouTube 影片，按播放器工具列上的 **DualCue 按鈕**，完成！
 
